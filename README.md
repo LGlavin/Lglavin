@@ -8,9 +8,6 @@ to AI integration to deployment and automated workflows.
 
 ## 🚀 Featured Projects
 
-**[Solune](https://www.getsolune.com)** — Cycle-synced nutrition iOS app with AI food scanning, 
-adaptive macro targets, and personalized guidance. Live on the App Store.
-
 **[Job Fit Analyzer](https://github.com/LGlavin/job_fit_analyzer)** — LangGraph agentic workflow with LangSmith 
 tracing that scores resume-to-job fit, extracts requirements, identifies gaps, 
 and stores results in Airtable.
